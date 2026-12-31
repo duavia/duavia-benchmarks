@@ -1,4 +1,6 @@
-# Duavia benchmarks
+# Duavia API benchmarks for OpenAPI contract retrieval
+
+Measure how long partner clients take to fetch an authenticated OpenAPI contract from Duavia over HTTPS. This Python benchmark reports requests per second, median latency and p95 latency for `GET /api/openapi.json` at a chosen concurrency level.
 
 ### Authenticated OpenAPI contract
 
